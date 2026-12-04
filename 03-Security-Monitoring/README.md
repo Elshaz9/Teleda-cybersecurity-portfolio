@@ -14,4 +14,3 @@ Work includes IDS deployment, interface monitoring, rule testing, alert interpre
 
 Used to review and investigate Suricata events in the lab.
 
-Configuration notes will distinguish lab-specific settings from general guidance and will not include secrets or sensitive deployment details.
