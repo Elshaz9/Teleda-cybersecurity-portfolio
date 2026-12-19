@@ -49,19 +49,11 @@ To practise basic helpdesk ticket management using GLPI and maintain a clear rec
 | Assigned to | it.support |
 | Detection source | Suricata |
 | Source host | Kali – 192.168.10.40 |
-| Destination host | Server1 – 192.168.10.10 |
-
-## Follow-up Note
-
-The initial follow-up recorded:
-
-> Initial triage started. Reviewed the Suricata alert (SID 1000001) reporting possible TCP SYN scanning from Kali (192.168.10.40) toward Server1 (192.168.10.10).
->
-> The event is mapped to MITRE ATT&CK T1046 (Network Service Discovery). Further review of the event details and destination-host telemetry is required to confirm the scope and determine whether the activity was expected or unauthorized.
+| Destination host | Server1 – 
 
 ## Outcome
 
-A GLPI incident ticket was created, classified, prioritised, assigned to the support team, and updated with an initial follow-up note. The ticket remained in Processing, so this exercise demonstrates ticket intake and initial handling; it does not claim that the incident was fully resolved or closed.
+A GLPI incident ticket was created, classified, prioritised, assigned to the support team, and updated with an initial follow-up note. The ticket remained in Processing, so this exercise demonstrates ticket intake and initial handling. It does not claim that the incident was fully resolved or closed.
 
 ## Skills Demonstrated
 
