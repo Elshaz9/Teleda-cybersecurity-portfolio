@@ -24,15 +24,11 @@ The matching Suricata alert records were also reviewed in Splunk. The recorded c
 The following five screenshots are stored in the repository's `06-Evidence` folder. Select a filename to open its image.
 
 
-1. [01-SOC-Alert-GLPI-Ticket-Details.png](../06-Evidence/01-SOC-Alert-GLPI-Ticket-Details.png)
-2. 
-3. [02-SOC-Alert-Initial-Investigation-Followup.png](../06-Evidence/02-SOC-Alert-Initial-Investigation-Followup.png)
-4. 
-5. [03-Suricata-SYN-Scan-Alert.png](../06-Evidence/03-Suricata-SYN-Scan-Alert.png)
-6. 
-7. [04-Splunk-SOC-Alert-Search.png](../06-Evidence/04-Splunk-SOC-Alert-Search.png)
-8.  
-9. [05-GLPI-SOC-Ticket-Assignment.png](../06-Evidence/05-GLPI-SOC-Ticket-Assignment.png) 
+ [01-SOC-Alert-GLPI-Ticket-Details.png](../06-Evidence/01-SOC-Alert-GLPI-Ticket-Details.png)
+ [02-SOC-Alert-Initial-Investigation-Followup.png](../06-Evidence/02-SOC-Alert-Initial-Investigation-Followup.png)
+ [03-Suricata-SYN-Scan-Alert.png](../06-Evidence/03-Suricata-SYN-Scan-Alert.png)
+ [04-Splunk-SOC-Alert-Search.png](../06-Evidence/04-Splunk-SOC-Alert-Search.png)
+ [05-GLPI-SOC-Ticket-Assignment.png](../06-Evidence/05-GLPI-SOC-Ticket-Assignment.png) 
 ## 4. GLPI Ticket Follow-up
 
 The related GLPI ticket was used to record the initial triage activity. The follow-up noted that the Suricata alert reported possible TCP SYN scanning from Kali (192.168.10.40) toward Server1 (192.168.10.10), and that further review of event details and destination-host telemetry was required.
