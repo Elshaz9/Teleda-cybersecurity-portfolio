@@ -17,18 +17,19 @@ Suricata detected TCP SYN scanning activity from the Kali Linux lab machine (192
 - Related GLPI ticket: Ticket #3, TELEDA SOC - Possible TCP SYN Port Scan
 - GLPI ticket status: Processing
 
+The matching Suricata alert records were also reviewed in Splunk. The recorded count of 3,944 refers to matching alert records in the selected dataset, not 3,944 separate incidents.
+
 ## 3. Additional Screenshot Evidence
 
-The following five screenshots were captured for this investigation and its GLPI follow-up:
+The following five screenshots are stored in the repository's `06-Evidence` folder. Select a filename to open its image.
 
-| No. | Screenshot filename | Evidence purpose |
+| No. | Screenshot | Evidence purpose |
 |---|---|---|
-| 1 | 01-SOC-Alert-GLPI-Ticket-Details.png | Shows the GLPI SOC alert ticket details. |
-| 2 | 02-SOC-Alert-Initial-Investigation-Followup.png | Shows the initial investigation follow-up recorded on the ticket. |
-| 3 | 03-Suricata-SYN-Scan-Alert.png | Shows the Suricata SYN scan alert. |
-| 4 | 04-Splunk-SOC-Alert-Search.png | Shows the Splunk search used to review the SOC alert records. |
-| 5 | 05-GLPI-SOC-Ticket-Assignment.png | Shows the GLPI ticket assignment information. |
-
+| 1 | [01-SOC-Alert-GLPI-Ticket-Details.png](../06-Evidence/01-SOC-Alert-GLPI-Ticket-Details.png) | Shows the GLPI SOC alert ticket details. |
+| 2 | [02-SOC-Alert-Initial-Investigation-Followup.png](../06-Evidence/02-SOC-Alert-Initial-Investigation-Followup.png) | Shows the initial investigation follow-up recorded on the ticket. |
+| 3 | [03-Suricata-SYN-Scan-Alert.png](../06-Evidence/03-Suricata-SYN-Scan-Alert.png) | Shows the Suricata SYN scan alert. |
+| 4 | [04-Splunk-SOC-Alert-Search.png](../06-Evidence/04-Splunk-SOC-Alert-Search.png) | Shows the Splunk search used to review the SOC alert records. |
+| 5 | [05-GLPI-SOC-Ticket-Assignment.png](../06-Evidence/05-GLPI-SOC-Ticket-Assignment.png) | Shows the GLPI ticket assignment information. |
 
 ## 4. GLPI Ticket Follow-up
 
@@ -41,6 +42,7 @@ The ticket remained in Processing. This document does not claim that the investi
 - The screenshots support the detection review and the ticket-management steps documented above.
 - The alert count represents matching log records, not a count of distinct incidents.
 - No conclusion about successful exploitation or host compromise is made here.
+- Keep these additional screenshots separate from the original evidence image referenced in the original SOC-001 report.
 
 ## 6. Related Project
 
