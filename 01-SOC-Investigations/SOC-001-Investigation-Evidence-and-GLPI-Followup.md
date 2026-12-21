@@ -25,9 +25,13 @@ The following five screenshots are stored in the repository's `06-Evidence` fold
 
 
  [01-SOC-Alert-GLPI-Ticket-Details.png](../06-Evidence/01-SOC-Alert-GLPI-Ticket-Details.png)
+ 
  [02-SOC-Alert-Initial-Investigation-Followup.png](../06-Evidence/02-SOC-Alert-Initial-Investigation-Followup.png)
+ 
  [03-Suricata-SYN-Scan-Alert.png](../06-Evidence/03-Suricata-SYN-Scan-Alert.png)
+ 
  [04-Splunk-SOC-Alert-Search.png](../06-Evidence/04-Splunk-SOC-Alert-Search.png)
+ 
  [05-GLPI-SOC-Ticket-Assignment.png](../06-Evidence/05-GLPI-SOC-Ticket-Assignment.png) 
 ## 4. GLPI Ticket Follow-up
 
