@@ -17,8 +17,6 @@ Suricata detected TCP SYN scanning activity from the Kali Linux lab machine (192
 - Related GLPI ticket: Ticket #3, TELEDA SOC - Possible TCP SYN Port Scan
 - GLPI ticket status: Processing
 
-The matching Suricata alert records were also reviewed in Splunk. The recorded count of 3,944 refers to matching alert records in the selected dataset, not 3,944 separate incidents.
-
 ## 3. Additional Screenshot Evidence
 
 The following five screenshots were captured for this investigation and its GLPI follow-up:
@@ -31,7 +29,6 @@ The following five screenshots were captured for this investigation and its GLPI
 | 4 | 04-Splunk-SOC-Alert-Search.png | Shows the Splunk search used to review the SOC alert records. |
 | 5 | 05-GLPI-SOC-Ticket-Assignment.png | Shows the GLPI ticket assignment information. |
 
-These filenames are the evidence references for this document. Confirm that each image is present in the repository's evidence folder before treating it as an uploaded GitHub artifact.
 
 ## 4. GLPI Ticket Follow-up
 
@@ -44,7 +41,6 @@ The ticket remained in Processing. This document does not claim that the investi
 - The screenshots support the detection review and the ticket-management steps documented above.
 - The alert count represents matching log records, not a count of distinct incidents.
 - No conclusion about successful exploitation or host compromise is made here.
-- Keep these additional screenshots separate from the original evidence image referenced in the original SOC-001 report.
 
 ## 6. Related Project
 
