@@ -18,22 +18,22 @@ To practise basic helpdesk ticket management using GLPI and maintain a clear rec
 ## Work Performed
 
 1. **Created the ticket**  
-   Created a GLPI incident ticket titled **TELEDA SOC - Possible TCP SYN Port Scan** to record a security alert received from the lab monitoring environment.
+   I sreated a GLPI incident ticket titled **TELEDA SOC - Possible TCP SYN Port Scan** to record a security alert received from the lab monitoring environment.
 
 2. **Selected the ticket classification**  
-   Set the ticket type to **Incident** and selected the **Network** category.
+   I set the ticket type to **Incident** and selected the **Network** category.
 
 3. **Set the priority**  
-   Set the ticket priority to **High** so the alert would receive attention.
+   I set the ticket priority to **High** so the alert would receive attention.
 
 4. **Assigned the ticket**  
-   Assigned the ticket to the **it.support** team for handling.
+   I assigned the ticket to the **it.support** team for handling.
 
 5. **Updated the ticket status**  
    The ticket was placed in **Processing** while the initial review was underway.
 
 6. **Added a follow-up note**  
-   Recorded that Suricata had reported possible TCP SYN scanning from Kali (192.168.10.40) toward Server1 (192.168.10.10). The note identified the alert as requiring further review rather than treating the alert alone as proof of a compromise.
+  I recorded that Suricata had reported possible TCP SYN scanning from Kali (192.168.10.40) toward Server1 (192.168.10.10). The note identified the alert as requiring further review rather than treating the alert alone as proof of a compromise.
 
 ## Ticket Record
 
@@ -53,7 +53,7 @@ To practise basic helpdesk ticket management using GLPI and maintain a clear rec
 
 ## Outcome
 
-A GLPI incident ticket was created, classified, prioritised, assigned to the support team, and updated with an initial follow-up note. The ticket remained in Processing, so this exercise demonstrates ticket intake and initial handling. It does not claim that the incident was fully resolved or closed.
+A GLPI incident ticket was created, classified, prioritised, assigned to the support team, and updated with an initial follow-up note. The ticket remained in Processing, so this exercise demonstrates ticket intake and initial handling. 
 
 ## Skills Demonstrated
 
@@ -62,7 +62,6 @@ A GLPI incident ticket was created, classified, prioritised, assigned to the sup
 - Setting ticket priority
 - Assigning tickets to a support team
 - Updating ticket status
-- Adding clear follow-up notes
 - Keeping an auditable record of support activity
 
 ## Evidence
