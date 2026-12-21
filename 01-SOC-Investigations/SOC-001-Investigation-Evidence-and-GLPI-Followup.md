@@ -77,4 +77,3 @@ The following screenshots were captured during the SOC-001 investigation and GLP
 - **SOC-001 – Suricata TCP SYN Port Scan Investigation:** the original security investigation report.
 - **IT-001 – GLPI Incident Ticket Management and Assignment:** the IT Support document describing the ticket-management workflow.
 
-This document connects the additional investigation evidence to the original SOC-001 case without duplicating the IT-001 ticket-management write-up.
